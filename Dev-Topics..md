@@ -36,15 +36,14 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
 * *new barry’s quick and dirty
 
 
-* IT Infrastructure / physical
-    * *new* bc IT = hw | sw | db | nw
-    * Tech Stacks
-        * LAMP
-        * MEAN = > MEEN 
-    * PaaS = Render
-  - Infrastructure: classic/OS: L(inux)A(pache)M(ySql)P(hp) ==> M(ongo)E(xpress.js)~~A(ngular.js)~~E(js)N(ode.js)
+## IT Infrastructure / physical
+* *new* bc IT = hw | sw | db | nw
+* Tech Stacks
+  * LAMP
+  * MEAN = > MEEN 
+* PaaS = Render
+* Infrastructure: classic/OS: L(inux)A(pache)M(ySql)P(hp) ==> M(ongo)E(xpress.js)~~A(ngular.js)~~E(js)N(ode.js)
  
-
 ## Day 01, Getting Started, catch the local express! 
     * how to get “hello local express” 
 * On Github 
