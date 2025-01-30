@@ -7,7 +7,7 @@ new*
 what’s important; this code? nah. maybe following around trace a path
 but the process, the dev platform, how you approach troubleshooting, deal with adversity 
 
-* What are we doing?
+## What are we doing?
     * Ascribing to DevOps, looking to 
         * Dev: Plan - Code Build - Test - 
         * ascribing to Agile/SCRUM
@@ -18,7 +18,8 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
     * Process & the Product
         * Dev like a Product 
             * A car in a factory: Lean, Kaizen, …
-* Agile/SCRUM
+
+## Agile/SCRUM
     * agile: manifesto & 12 principles, an ethos 
     * agile umbrella, and Scrum 
     * 3x3: artifacts, roles, ceremonies
@@ -26,20 +27,25 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
     * lists: Product to Sprint backlog
     * Sprint = 2-4 week concerted effort
     * Tasks = “cards” (e.g. GitHub issues)
-* IS Architecture / logical
+
+## IS Architecture / logical
     * Client Server
     * N-Tier
-    * (Networks: Mesh, Ring) 
-    * MVC
+    * (Networks: Mesh, Ring, P2P) 
+    * MVC, SPA, Restful API, XaaS, serverless 
     * *new barry’s quick and dirty
+
+
 * IT Infrastructure / physical
     * *new* bc IT = hw | sw | db | nw
     * Tech Stacks
         * LAMP
         * MEAN = > MEEN 
-    * PaaS 
+    * PaaS = Render
+  - Infrastructure: classic/OS: L(inux)A(pache)M(ySql)P(hp) ==> M(ongo)E(xpress.js)~~A(ngular.js)~~E(js)N(ode.js)
+ 
 
-* Day 01, Getting Started, catch the local express! 
+## Day 01, Getting Started, catch the local express! 
     * how to get “hello local express” 
 * On Github 
     * new repo
@@ -98,7 +104,7 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
     * see your code? see your commit messages? 
 * all for now!
 
-* Spinning (back) up
+## Spinning (back) up
     * how to re-start on existing dev work 
 * Run your deploy TEST
     * from REPO, click link to app and give render some time
@@ -128,7 +134,7 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
     * launch that puppy! 🐶 
     * refactor: port variable 
 
-* Gettin nodemon
+## Gettin nodemon
     * npm i nodemon
     * grab starter code from npm js.org
         * require(“nodemon”)
@@ -140,7 +146,7 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
         * rs
         * ctrl+C 
 
-* Gettin view, hows the view?
+## Gettin view, hows the view?
     * npm i ejs
     * create subdir “views”
     * make a file in there whatever.ejs
@@ -153,7 +159,7 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
     * neat!
 
 
-* Gettin mongo’d
+## Gettin mongo’d
     * on mongo atlas, login/create acc’t (via gh oAuth2 is difficult, but try!)
     * hierarchy:
         * org > project0 > cluster > database > collections (tables) > fields (rows, records) 
@@ -164,7 +170,7 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
     * pause for dotenv!
 
 
-* dot env
+## dot env
     * npm i dotenv
     * touch .env
     * put in a var all caps: MONGO_URI = “string value”
@@ -172,14 +178,14 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
     * totally replace <db-username> with yours. Nuke the < & > too!
     * same with your password, nuke those brackets, baby! (old timer trick o’ the trade) how to know…read that part but also, be old. 
 
-* picking back up, mongo’d 
+## picking back up, mongo’d 
     * npm i mongodb (not mongo)
     * replace uri with process.env.MONGO_URI
     * run and test for your ping!
     * errors? 1000 🦆 s its your connection string, user name typo, password error, whatevs 
 
 
-* Troubleshooting process
+## Troubleshooting process
     * where am I at? gotta get down to local
     * wacky git stuff, conflicts, repo in a repo? nuke it, re-clone
     * on local? I’ll do this
@@ -193,9 +199,6 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
         * watch log, where fail
         * variable names? exist in both .ejs and app.render() call? 
 
-* Building mongodb endpoints
+## Building mongodb endpoints
     * create/read/update/d
 
-1. Architecture & Infrastructure
-  1. Architectures: logical / P2P, Mesh, Client Server Arch. (CSA), N-tier ==> SPA, MVC, RestfulAPI ...
-  1. Infrastructure: physical / classic OS: L(inux)A(pache)M(ySql)P(hp) ==> M(ongo)E(xpress.js)~~A(ngular.js)~~E(js)N(ode.js)
