@@ -20,20 +20,20 @@ but the process, the dev platform, how you approach troubleshooting, deal with a
     * A car in a factory: Lean, Kaizen, …
 
 ## Agile/SCRUM
-    * agile: manifesto & 12 principles, an ethos 
-    * agile umbrella, and Scrum 
-    * 3x3: artifacts, roles, ceremonies
-    * potentially shippable product
-    * lists: Product to Sprint backlog
-    * Sprint = 2-4 week concerted effort
-    * Tasks = “cards” (e.g. GitHub issues)
+* agile: manifesto & 12 principles, an ethos 
+* agile umbrella, and Scrum 
+* 3x3: artifacts, roles, ceremonies
+* potentially shippable product
+* lists: Product to Sprint backlog
+* Sprint = 2-4 week concerted effort
+* Tasks = “cards” (e.g. GitHub issues)
 
 ## IS Architecture / logical
-    * Client Server
-    * N-Tier
-    * (Networks: Mesh, Ring, P2P) 
-    * MVC, SPA, Restful API, XaaS, serverless 
-    * *new barry’s quick and dirty
+* Client Server
+* N-Tier
+* (Networks: Mesh, Ring, P2P) 
+* MVC, SPA, Restful API, XaaS, serverless 
+* *new barry’s quick and dirty
 
 
 * IT Infrastructure / physical
