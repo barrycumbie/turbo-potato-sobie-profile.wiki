@@ -8,16 +8,16 @@ what’s important; this code? nah. maybe following around trace a path
 but the process, the dev platform, how you approach troubleshooting, deal with adversity 
 
 ## What are we doing?
-    * Ascribing to DevOps, looking to 
-        * Dev: Plan - Code Build - Test - 
-        * ascribing to Agile/SCRUM
-    * Make a Full Stack App
-        * persistent data, round trip 
-        * CRUD via HTTP f/n
-        * RestFUL API, MVC, SPA, async
-    * Process & the Product
-        * Dev like a Product 
-            * A car in a factory: Lean, Kaizen, …
+  * Ascribing to DevOps, looking to 
+    * Dev: Plan - Code Build - Test - 
+    * ascribing to Agile/SCRUM
+  * Make a Full Stack App
+    * persistent data, round trip 
+    * CRUD via HTTP f/n      
+    * RestFUL API, MVC, SPA, async
+  * Process & the Product
+    * Dev like a Product 
+    * A car in a factory: Lean, Kaizen, …
 
 ## Agile/SCRUM
     * agile: manifesto & 12 principles, an ethos 
